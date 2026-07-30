@@ -38,6 +38,14 @@ cmake --build build --config Release
 - [anduril-opensky-lattice-bridge](https://github.com/Polybolos-Institute/anduril-opensky-lattice-bridge)
 - [anduril-lattice-stream-watcher](https://github.com/Polybolos-Institute/anduril-lattice-stream-watcher)
 
+## Beyond this open foundation
+
+This repository is MIT open foundation.
+
+Production contested / denied-comms C2 needs more: adaptive track-state estimation, pursuit-evasion geometry, decision authority, and operator HOTL. Those layers stay proprietary at Polybolos Institute.
+
+Integration inquiries: mark.brown@polybolos.org · https://www.polybolos.org
+
 ## License
 
 MIT - see [LICENSE](LICENSE).
